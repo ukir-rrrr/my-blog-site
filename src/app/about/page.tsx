@@ -108,12 +108,14 @@ export default function AboutPage() {
         </div>
 
         <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between md:absolute md:inset-x-0 md:bottom-8 lg:bottom-10">
-          <div className="about-quiet-copy max-w-[22rem] text-left sm:max-w-[21rem] md:max-w-[22rem] lg:max-w-[23rem]">
+          <div className="about-quiet-copy mx-auto max-w-[22rem] text-center sm:mx-0 sm:text-left sm:max-w-[21rem] md:max-w-[22rem] lg:max-w-[23rem]">
             <p className="text-[1.75rem] font-bold leading-[1.08] tracking-[-0.02em] text-foreground sm:text-[1.875rem] md:text-[2rem]">
               Getting better is the point.
             </p>
             <p className="mt-2 text-[0.8125rem] leading-[1.45] text-muted-foreground sm:text-[0.84375rem] sm:leading-[1.5] md:mt-2.5">
-              できないことができるようになる。知らなかったことを知って、さらに力をつける。エンジニアリングはまだまだ勉強中で、それでも学びながら、プロダクトを積み上げています。
+              昨日できなかったことを、今日できるようにする。
+              <br />
+              学び続けながら、プロダクトをつくっています。
             </p>
           </div>
 
